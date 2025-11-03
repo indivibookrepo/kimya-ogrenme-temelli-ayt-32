@@ -1,0 +1,1 @@
+# kimya-ogrenme-temelli-ayt-32
